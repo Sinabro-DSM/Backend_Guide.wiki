@@ -3,7 +3,7 @@
 ## back-end study guide
 
 
-### back-end소개
+### * back-end소개
 
 - 서버란?
 - 클라이언트란?
