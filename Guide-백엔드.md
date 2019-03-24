@@ -9,7 +9,6 @@
 - 클라이언트란?
 - 웹 구동 방식
 
-
 ### 언어 선택 
 
 - Python
@@ -52,6 +51,8 @@
 - NoSQL의 이해
     - Not only SQL
     - Schemaless
+- RDB와 NoSQL의 차이점
+- 엔진 선택 후 세팅해보기
 - 트렌젝션
 
 ### 네트워크
