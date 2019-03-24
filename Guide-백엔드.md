@@ -18,9 +18,7 @@
 ### 프레임워크 
 
 - 프레임워크 소개
-
 - 라이브러리란
-
 - 라이브러리와 프레임워크의 차이점
 
 - https://moolgogiheart.tistory.com/87
@@ -28,9 +26,7 @@
 ### 서버-클라이언트
 
 - 서버 
-
     - Rquest란
-
     - Response란
 
 - 클라이언트-클라이언트(Peer to Peer)
@@ -38,35 +34,28 @@
 ### HTTP
 
 - HTTP이란
-    
     - HTTP STATUS CODE
-
 - HTTPS이란
-
 - HTTP 프로토콜
 
 ### RESTful
 
 - RESTful이란
-
 - RESTful
 
 ### 데이터베이스
 
 - 데이터베이스란?
-
-- 구조 이해
-    
-    - 
-
-- 
-
-- Transaction
+- 데이터베이스 구조 이해
+- RDB란
+    - SQL
+- NoSQL의 이해
+    - Not only SQL
+    - Schemaless
+- 트렌젝션
 
 ### 네트워크
 
 - PORT
-
 - TCP/UDP
-
 - IP
