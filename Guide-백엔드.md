@@ -12,7 +12,7 @@
 ### 언어 선택 
 
 - Python
-- Java script
+- Javascript
 
 ### 프레임워크 
 
