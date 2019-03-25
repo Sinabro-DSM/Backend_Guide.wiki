@@ -25,7 +25,7 @@
 ### 서버-클라이언트
 
 - 서버 
-    - Rquest란
+    - Request란
     - Response란
 
 - 클라이언트-클라이언트(Peer to Peer)
